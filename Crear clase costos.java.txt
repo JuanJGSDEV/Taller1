@@ -1,0 +1,42 @@
+Crear clase costos.java 
+
+Esta clase representa los tres posibles costos:
+Familiar
+Empresarial
+Infantil
+
+package com.example.agenciaartistas.model;
+
+public class Costos {
+
+    private double familiar;
+    private double empresarial;
+    private double infantil;
+
+    public Costos() {
+    }
+
+    public double getFamiliar() {
+        return familiar;
+    }
+
+    public void setFamiliar(double familiar) {
+        this.familiar = familiar;
+    }
+
+    public double getEmpresarial() {
+        return empresarial;
+    }
+
+    public void setEmpresarial(double empresarial) {
+        this.empresarial = empresarial;
+    }
+
+    public double getInfantil() {
+        return infantil;
+    }
+
+    public void setInfantil(double infantil) {
+        this.infantil = infantil;
+    }
+}

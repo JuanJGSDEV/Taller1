@@ -1,0 +1,34 @@
+package com.ganan.taller.Model;
+
+public class Costo {
+    private double familiar;
+    private double empresarial;
+    private double infantil;
+
+    public Costo() {
+    }
+
+    public double getFamiliar() {
+        return familiar;
+    }
+
+    public void setFamiliar(double familiar) {
+        this.familiar = familiar;
+    }
+
+    public double getEmpresarial() {
+        return empresarial;
+    }
+
+    public void setEmpresarial(double empresarial) {
+        this.empresarial = empresarial;
+    }
+
+    public double getInfantil() {
+        return infantil;
+    }
+
+    public void setInfantil(double infantil) {
+        this.infantil = infantil;
+    }
+}
