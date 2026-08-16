@@ -1,17 +1,16 @@
 package com.ganan.taller.Model;
 
+import com.ganan.taller.Model.Costo;
+
 public class Artista {
 
-    private String identificacion;
+    private int identificacion;
     private String nombres;
     private String apellidos;
     private String generoArtistico;
     private Costo costos;
 
-    public Artista() {
-    }
-
-    public Artista(String identificacion, String nombres,
+    public Artista(int identificacion, String nombres,
                    String apellidos, String generoArtistico) {
 
         this.identificacion = identificacion;
@@ -21,11 +20,11 @@ public class Artista {
         this.costos = new Costo();
     }
 
-    public String getIdentificacion() {
+    public int getIdentificacion() {
         return identificacion;
     }
 
-    public void setIdentificacion(String identificacion) {
+    public void setIdentificacion(int identificacion) {
         this.identificacion = identificacion;
     }
 
@@ -60,4 +59,6 @@ public class Artista {
     public void setCostos(Costo costos) {
         this.costos = costos;
     }
+
+    
 }

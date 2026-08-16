@@ -8,6 +8,12 @@ public class Costo {
     public Costo() {
     }
 
+    public Costo(double familiar, double empresarial, double infantil) {
+        this.familiar = familiar;
+        this.empresarial = empresarial;
+        this.infantil = infantil;
+    }
+
     public double getFamiliar() {
         return familiar;
     }
